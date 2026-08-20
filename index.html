@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+       
+        <link rel="stylesheet" href="content/css/style.css">
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+         <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+         <script src="https://unpkg.com/masonry-layout@4/dist/masonry.pkgd.min.js"></script>
+    </head>
+    <body>
+        <header class="header-section">
+            <div class="container">
+                <div class="header-box">
+                    <div class="header-row">
+                        <div class="header-logo">
+                            <img src="content/images/Meubel House_Logos-05.png" alt="logo" class="logo">
+                            <h1 class="header-text">Furniro</h1>
+                        </div>
+                        <div class="header-menu">
+                            <ul class="menu">
+                                <li>
+                                    <a href="">Home</a>
+                                </li>
+                                <li>
+                                    <a href="">Shop</a>
+                                </li>
+                                <li>
+                                    <a href="">About</a>
+                                </li>
+                                <li>
+                                    <a href="">Contact</a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="header-icon">
+                            <ul>
+                                <li>
+                                    <button type="button">
+                                        <svg
+                                            width="24"
+                                            height="19"
+                                            viewBox="0 0 24 19"
+                                            fill="none"
+                                            xmlns="http://www.w3.org/2000/svg"
+                                        >
+                                            <path d="M21 9.33333V3.5H23.3333V10.5H21M21 15.1667H23.3333V12.8333H21M9.33333 10.5C12.4483 10.5 18.6667 12.0633 18.6667 15.1667V18.6667H0V15.1667C0 12.0633 6.21833 10.5 9.33333 10.5ZM9.33333 0C10.571 0 11.758 0.491665 12.6332 1.36683C13.5083 2.242 14 3.42899 14 4.66667C14 5.90434 13.5083 7.09133 12.6332 7.9665C11.758 8.84167 10.571 9.33333 9.33333 9.33333C8.09566 9.33333 6.90867 8.84167 6.0335 7.9665C5.15833 7.09133 4.66667 5.90434 4.66667 4.66667C4.66667 3.42899 5.15833 2.242 6.0335 1.36683C6.90867 0.491665 8.09566 0 9.33333 0ZM9.33333 12.7167C5.86833 12.7167 2.21667 14.42 2.21667 15.1667V16.45H16.45V15.1667C16.45 14.42 12.7983 12.7167 9.33333 12.7167ZM9.33333 2.21667C8.68355 2.21667 8.06039 2.47479 7.60092 2.93425C7.14146 3.39372 6.88333 4.01689 6.88333 4.66667C6.88333 5.31645 7.14146 5.93961 7.60092 6.39908C8.06039 6.85854 8.68355 7.11667 9.33333 7.11667C9.98311 7.11667 10.6063 6.85854 11.0657 6.39908C11.5252 5.93961 11.7833 5.31645 11.7833 4.66667C11.7833 4.01689 11.5252 3.39372 11.0657 2.93425C10.6063 2.47479 9.98311 2.21667 9.33333 2.21667Z" fill="black"/>
+                                        </svg>
+                                    </button>
+                                </li>
+                                <li>
+                                    <button type="button">
+                                        <svg
+                                            width="25"
+                                            height="25"
+                                            viewBox="0 0 25 25"
+                                            fill="none"
+                                            xmlns="http://www.w3.org/2000/svg"
+                                        >
+                                            <path
+                                                d="M23.1667 23.1667L17.933 17.9237M20.8333 10.9167C20.8333 13.5467 19.7885 16.0691 17.9288 17.9288C16.0691 19.7885 13.5467 20.8333 10.9167 20.8333C8.2866 20.8333 5.76426 19.7885 3.90452 17.9288C2.04479 16.0691 1 13.5467 1 10.9167C1 8.2866 2.04479 5.76426 3.90452 3.90452C5.76426 2.04479 8.2866 1 10.9167 1C13.5467 1 16.0691 2.04479 17.9288 3.90452C19.7885 5.76426 20.8333 8.2866 20.8333 10.9167V10.9167Z"
+                                                stroke="black"
+                                                stroke-width="2"
+                                                stroke-linecap="round"
+                                            />
+                                        </svg>
+                                    </button>
+                                </li>
+                                <li>
+                                    <button type="button">
+                                        <svg
+                                            width="26"
+                                            height="23"
+                                            viewBox="0 0 26 23"
+                                            fill="none"
+                                            xmlns="http://www.w3.org/2000/svg"
+                                        >
+                                            <path
+                                                d="M6.83333 1C3.61217 1 1 3.58533 1 6.775C1 9.34983 2.02083 15.4608 12.0693 21.6383C12.2493 21.7479 12.456 21.8058 12.6667 21.8058C12.8774 21.8058 13.084 21.7479 13.264 21.6383C23.3125 15.4608 24.3333 9.34983 24.3333 6.775C24.3333 3.58533 21.7212 1 18.5 1C15.2788 1 12.6667 4.5 12.6667 4.5C12.6667 4.5 10.0545 1 6.83333 1Z"
+                                                stroke="black"
+                                                stroke-width="2"
+                                                stroke-linecap="round"
+                                                stroke-linejoin="round"
+                                            />
+                                        </svg>
+                                    </button>
+                                </li>
+                                <li>
+                                    <button type="button">
+                                        <svg
+                                            width="25"
+                                            height="23"
+                                            viewBox="0 0 25 23"
+                                            fill="none"
+                                            xmlns="http://www.w3.org/2000/svg"
+                                        >
+                                            <path d="M23.5621 15.6379H7.27891L8.09648 13.9727L21.6809 13.948C22.1402 13.948 22.534 13.6199 22.616 13.166L24.4973 2.63594C24.5465 2.35977 24.4727 2.07539 24.2922 1.85938C24.203 1.75306 24.0917 1.66743 23.9661 1.60841C23.8405 1.54939 23.7036 1.51839 23.5648 1.51758L6.28359 1.46016L6.13594 0.765625C6.04297 0.322656 5.64375 0 5.18984 0H0.965234C0.709238 0 0.463727 0.101694 0.282711 0.282711C0.101694 0.463727 0 0.709238 0 0.965235C0 1.22123 0.101694 1.46674 0.282711 1.64776C0.463727 1.82877 0.709238 1.93047 0.965234 1.93047H4.40781L5.05312 4.99844L6.6418 12.6902L4.59648 16.0289C4.49027 16.1723 4.42629 16.3425 4.4118 16.5203C4.3973 16.6981 4.43286 16.8765 4.51445 17.0352C4.67852 17.3605 5.00937 17.5656 5.37578 17.5656H7.09297C6.72689 18.0519 6.52915 18.6441 6.52969 19.2527C6.52969 20.8004 7.7875 22.0582 9.33516 22.0582C10.8828 22.0582 12.1406 20.8004 12.1406 19.2527C12.1406 18.643 11.9383 18.0496 11.5773 17.5656H15.9824C15.6163 18.0519 15.4186 18.6441 15.4191 19.2527C15.4191 20.8004 16.677 22.0582 18.2246 22.0582C19.7723 22.0582 21.0301 20.8004 21.0301 19.2527C21.0301 18.643 20.8277 18.0496 20.4668 17.5656H23.5648C24.0953 17.5656 24.5301 17.1336 24.5301 16.6004C24.5285 16.3447 24.4258 16.0999 24.2445 15.9196C24.0631 15.7393 23.8178 15.638 23.5621 15.6379ZM6.68555 3.36328L22.4301 3.41523L20.8879 12.0504L8.52031 12.0723L6.68555 3.36328ZM9.33516 20.1168C8.85937 20.1168 8.47109 19.7285 8.47109 19.2527C8.47109 18.777 8.85937 18.3887 9.33516 18.3887C9.81094 18.3887 10.1992 18.777 10.1992 19.2527C10.1992 19.4819 10.1082 19.7017 9.94614 19.8637C9.7841 20.0258 9.56432 20.1168 9.33516 20.1168ZM18.2246 20.1168C17.7488 20.1168 17.3605 19.7285 17.3605 19.2527C17.3605 18.777 17.7488 18.3887 18.2246 18.3887C18.7004 18.3887 19.0887 18.777 19.0887 19.2527C19.0887 19.4819 18.9976 19.7017 18.8356 19.8637C18.6735 20.0258 18.4538 20.1168 18.2246 20.1168Z" fill="black"/>
+                                        </svg>
+                                    </button>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <main class="">
+            <section class="banner-section">
+                <div class="banner-image-wrapper">
+                    <img src="content/images/scandinavian-interior-mockup-wall-decal-background 1.png" alt="" class="banner-image">
+                </div>
+                <div class="banner-info">
+                    <h3 class="sub-heading">New Arrival</h3>
+                    <h1 class="banner-heading">Discover Our New Collection</h1>
+                    <p class="text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis, explicabo</p>
+                    <button class="button" type="button">Buy Now</button>
+                </div>
+            </section>
+            <section class="category-section">
+                <div class="container">
+                    <div class="category-info">
+                        <h2 class="category-heading">Browse The Range</h2>
+                        <p class="category-sub-heading">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                    </div>
+                    <div class="category-image-wrapper">
+                        <ul class="category-image-list">
+                            <li>
+                                <a href=""><img src="content/images/Mask Group.png" alt="" class="category-image"></a>
+                                <h3>Dining</h3>
+                            </li>
+                            <li>
+                                <a href=""><img src="content/images/Image-living room.png" alt="" class="category-image"></a>
+                                <h3>Living</h3>
+                            </li>
+                            <li>
+                                <a href=""><img src="content/images/Mask Group (1).png" alt="" class="category-image"></a>
+                                <h3>Bedroom</h3>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+            <section class="product-section">
+                <div class="container">
+                    <div class="product-header">
+                        <h2 class="product-heading">Our Products</h2>
+                    </div>
+                    <div class="product-card-wrapper">
+                        <div class="product-card">
+                            <div class="product-image">
+                                <a href=""><img src="content/images/Images.png" alt="Syltherine"></a>
+                                <span class="badge sale">-30%</span>
+                            </div>
+                            <div class="product-info">
+                                <a href="">
+                                    <h3>Syltherine</h3>
+                                </a>
+                                <p>Stylish cafe chair</p>
+                                <p class="price">Rp 2.500.000
+                                    <span class="old-price">Rp 3.500.000</span>
+                                </p>
+                            </div>
+                            <div class="hover-overlay">
+                                <div class="overlay">
+                                    <button class="btn-add"><a href="">Add to cart</a></button>
+                                    <div class="actions">
+                                        <a href=""><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960"
+                                                width="24px" fill="#e3e3e3">
+                                                <path
+                                                    d="M680-80q-50 0-85-35t-35-85q0-6 3-28L282-392q-16 15-37 23.5t-45 8.5q-50 0-85-35t-35-85q0-50 35-85t85-35q24 0 45 8.5t37 23.5l281-164q-2-7-2.5-13.5T560-760q0-50 35-85t85-35q50 0 85 35t35 85q0 50-35 85t-85 35q-24 0-45-8.5T598-672L317-508q2 7 2.5 13.5t.5 14.5q0 8-.5 14.5T317-452l281 164q16-15 37-23.5t45-8.5q50 0 85 35t35 85q0 50-35 85t-85 35Z" />
+                                            </svg>Share</a>
+                                        <a href=""><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960"
+                                                width="24px" fill="#e3e3e3">
+                                                <path
+                                                    d="m320-160-56-57 103-103H80v-80h287L264-503l56-57 200 200-200 200Zm320-240L440-600l200-200 56 57-103 103h287v80H593l103 103-56 57Z" />
+                                            </svg>Compare</a>
+                                        <a href=""><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960"
+                                                width="24px" fill="#e3e3e3">
+                                                <path
+                                                    d="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Z" />
+                                            </svg><span>Like</span></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="product-card">
+                            <div class="product-image">
+                                <a href=""><img src="content/images/image 2.png" alt="Leviosa"></a>
+                            </div>
+                            <div class="product-info">
+                                <a href="">
+                                    <h3>Leviosa</h3>
+                                </a>
+                                <p>Stylish cafe chair</p>
+                                <p class="price">Rp 2.500.000</p>
+                            </div>
+                            <div class="hover-overlay">
+                                <div class="overlay">
+                                    <button class="btn-add"><a href="">Add to cart</a></button>
+                                    <div class="actions">
+                                        <a href=""><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960"
+                                                width="24px" fill="#e3e3e3">
+                                                <path
+                                                    d="M680-80q-50 0-85-35t-35-85q0-6 3-28L282-392q-16 15-37 23.5t-45 8.5q-50 0-85-35t-35-85q0-50 35-85t85-35q24 0 45 8.5t37 23.5l281-164q-2-7-2.5-13.5T560-760q0-50 35-85t85-35q50 0 85 35t35 85q0 50-35 85t-85 35q-24 0-45-8.5T598-672L317-508q2 7 2.5 13.5t.5 14.5q0 8-.5 14.5T317-452l281 164q16-15 37-23.5t45-8.5q50 0 85 35t35 85q0 50-35 85t-85 35Z" />
+                                            </svg>Share</a>
+                                        <a href=""><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960"
+                                                width="24px" fill="#e3e3e3">
+                                                <path
+                                                    d="m320-160-56-57 103-103H80v-80h287L264-503l56-57 200 200-200 200Zm320-240L440-600l200-200 56 57-103 103h287v80H593l103 103-56 57Z" />
+                                            </svg>Compare</a>
+                                        <a href=""><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960"
+                                                width="24px" fill="#e3e3e3">
+                                                <path
+                                                    d="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Z" />
+                                            </svg><span>Like</span></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="product-card">
+                            <div class="product-image">
+                                <a href=""><img src="content/images/Images (3).png" alt="Syltherine"></a>
+                                <span class="badge sale">-30%</span>
+                            </div>
+                            <div class="product-info">
+                                <a href="">
+                                    <h3>Syltherine</h3>
+                                </a>
+                                <p>Stylish cafe chair</p>
+                                <p class="price">Rp 2.500.000
+                                    <span class="old-price">Rp 3.500.000</span>
+                                </p>
+                            </div>
+                            <div class="hover-overlay">
+                                <div class="overlay">
+                                    <button class="btn-add"><a href="">Add to cart</a></button>
+                                    <div class="actions">
+                                        <a href=""><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960"
+                                                width="24px" fill="#e3e3e3">
+                                                <path
+                                                    d="M680-80q-50 0-85-35t-35-85q0-6 3-28L282-392q-16 15-37 23.5t-45 8.5q-50 0-85-35t-35-85q0-50 35-85t85-35q24 0 45 8.5t37 23.5l281-164q-2-7-2.5-13.5T560-760q0-50 35-85t85-35q50 0 85 35t35 85q0 50-35 85t-85 35q-24 0-45-8.5T598-672L317-508q2 7 2.5 13.5t.5 14.5q0 8-.5 14.5T317-452l281 164q16-15 37-23.5t45-8.5q50 0 85 35t35 85q0 50-35 85t-85 35Z" />
+                                            </svg>Share</a>
+                                        <a href=""><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960"
+                                                width="24px" fill="#e3e3e3">
+                                                <path
+                                                    d="m320-160-56-57 103-103H80v-80h287L264-503l56-57 200 200-200 200Zm320-240L440-600l200-200 56 57-103 103h287v80H593l103 103-56 57Z" />
+                                            </svg>Compare</a>
+                                        <a href=""><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960"
+                                                width="24px" fill="#e3e3e3">
+                                                <path
+                                                    d="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Z" />
+                                            </svg><span>Like</span></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="product-card">
+                            <div class="product-image">
+                                <a href=""><img src="content/images/Images (4).png" alt="Syltherine"></a>
+                                <span class="badge new">New</span>
+            
+                            </div>
+                            <div class="product-info">
+                                <a href="">
+                                    <h3>Syltherine</h3>
+                                </a>
+                                <p>Stylish cafe chair</p>
+                                <p class="price">Rp 2.500.000
+                                    <span class="old-price">Rp 3.500.000</span>
+                                </p>
+                            </div>
+                            <div class="hover-overlay">
+                                <div class="overlay">
+                                    <button class="btn-add"><a href="">Add to cart</a></button>
+                                    <div class="actions">
+                                        <a href=""><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960"
+                                                width="24px" fill="#e3e3e3">
+                                                <path
+                                                    d="M680-80q-50 0-85-35t-35-85q0-6 3-28L282-392q-16 15-37 23.5t-45 8.5q-50 0-85-35t-35-85q0-50 35-85t85-35q24 0 45 8.5t37 23.5l281-164q-2-7-2.5-13.5T560-760q0-50 35-85t85-35q50 0 85 35t35 85q0 50-35 85t-85 35q-24 0-45-8.5T598-672L317-508q2 7 2.5 13.5t.5 14.5q0 8-.5 14.5T317-452l281 164q16-15 37-23.5t45-8.5q50 0 85 35t35 85q0 50-35 85t-85 35Z" />
+                                            </svg>Share</a>
+                                        <a href=""><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960"
+                                                width="24px" fill="#e3e3e3">
+                                                <path
+                                                    d="m320-160-56-57 103-103H80v-80h287L264-503l56-57 200 200-200 200Zm320-240L440-600l200-200 56 57-103 103h287v80H593l103 103-56 57Z" />
+                                            </svg>Compare</a>
+                                        <a href=""><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960"
+                                                width="24px" fill="#e3e3e3">
+                                                <path
+                                                    d="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Z" />
+                                            </svg><span>Like</span></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="product-card">
+                            <div class="product-image">
+                                <a href=""><img src="content/images/Images (5).png" alt="Syltherine"></a>
+                                <span class="badge sale">-30%</span>
+            
+                            </div>
+                            <div class="product-info">
+                                <a href="">
+                                    <h3>Syltherine</h3>
+                                </a>
+                                <p>Stylish cafe chair</p>
+                                <p class="price">Rp 2.500.000
+                                    <span class="old-price">Rp 3.500.000</span>
+                                </p>
+                            </div>
+                            <div class="hover-overlay">
+                                <div class="overlay">
+                                    <button class="btn-add"><a href="">Add to cart</a></button>
+                                    <div class="actions">
+                                        <a href=""><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960"
+                                                width="24px" fill="#e3e3e3">
+                                                <path
+                                                    d="M680-80q-50 0-85-35t-35-85q0-6 3-28L282-392q-16 15-37 23.5t-45 8.5q-50 0-85-35t-35-85q0-50 35-85t85-35q24 0 45 8.5t37 23.5l281-164q-2-7-2.5-13.5T560-760q0-50 35-85t85-35q50 0 85 35t35 85q0 50-35 85t-85 35q-24 0-45-8.5T598-672L317-508q2 7 2.5 13.5t.5 14.5q0 8-.5 14.5T317-452l281 164q16-15 37-23.5t45-8.5q50 0 85 35t35 85q0 50-35 85t-85 35Z" />
+                                            </svg>Share</a>
+                                        <a href=""><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960"
+                                                width="24px" fill="#e3e3e3">
+                                                <path
+                                                    d="m320-160-56-57 103-103H80v-80h287L264-503l56-57 200 200-200 200Zm320-240L440-600l200-200 56 57-103 103h287v80H593l103 103-56 57Z" />
+                                            </svg>Compare</a>
+                                        <a href=""><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960"
+                                                width="24px" fill="#e3e3e3">
+                                                <path
+                                                    d="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Z" />
+                                            </svg><span>Like</span></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="product-card">
+                            <div class="product-image">
+                                <a href=""><img src="content/images/Images (6).png" alt="Syltherine"></a>
+                                <span class="badge new">New</span>
+            
+                            </div>
+                            <div class="product-info">
+                                <a href="">
+                                    <h3>Syltherine</h3>
+                                </a>
+                                <p>Stylish cafe chair</p>
+                                <p class="price">Rp 2.500.000
+                                    <span class="old-price">Rp 3.500.000</span>
+                                </p>
+                            </div>
+                            <div class="hover-overlay">
+                                <div class="overlay">
+                                    <button class="btn-add"><a href="">Add to cart</a></button>
+                                    <div class="actions">
+                                        <a href=""><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960"
+                                                width="24px" fill="#e3e3e3">
+                                                <path
+                                                    d="M680-80q-50 0-85-35t-35-85q0-6 3-28L282-392q-16 15-37 23.5t-45 8.5q-50 0-85-35t-35-85q0-50 35-85t85-35q24 0 45 8.5t37 23.5l281-164q-2-7-2.5-13.5T560-760q0-50 35-85t85-35q50 0 85 35t35 85q0 50-35 85t-85 35q-24 0-45-8.5T598-672L317-508q2 7 2.5 13.5t.5 14.5q0 8-.5 14.5T317-452l281 164q16-15 37-23.5t45-8.5q50 0 85 35t35 85q0 50-35 85t-85 35Z" />
+                                            </svg>Share</a>
+                                        <a href=""><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960"
+                                                width="24px" fill="#e3e3e3">
+                                                <path
+                                                    d="m320-160-56-57 103-103H80v-80h287L264-503l56-57 200 200-200 200Zm320-240L440-600l200-200 56 57-103 103h287v80H593l103 103-56 57Z" />
+                                            </svg>Compare</a>
+                                        <a href=""><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960"
+                                                width="24px" fill="#e3e3e3">
+                                                <path
+                                                    d="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Z" />
+                                            </svg><span>Like</span></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="product-card">
+                            <div class="product-image">
+                                <a href=""><img src="content/images/Images (7).png" alt="Syltherine"></a>
+                                <span class="badge sale">-30%</span>
+                            </div>
+                            <div class="product-info">
+                                <a href="">
+                                    <h3>Syltherine</h3>
+                                </a>
+                                <p>Stylish cafe chair</p>
+                                <p class="price">Rp 2.500.000
+                                    <span class="old-price">Rp 3.500.000</span>
+                                </p>
+                            </div>
+                            <div class="hover-overlay">
+                                <div class="overlay">
+                                    <button class="btn-add"><a href="">Add to cart</a></button>
+                                    <div class="actions">
+                                        <a href=""><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960"
+                                                width="24px" fill="#e3e3e3">
+                                                <path
+                                                    d="M680-80q-50 0-85-35t-35-85q0-6 3-28L282-392q-16 15-37 23.5t-45 8.5q-50 0-85-35t-35-85q0-50 35-85t85-35q24 0 45 8.5t37 23.5l281-164q-2-7-2.5-13.5T560-760q0-50 35-85t85-35q50 0 85 35t35 85q0 50-35 85t-85 35q-24 0-45-8.5T598-672L317-508q2 7 2.5 13.5t.5 14.5q0 8-.5 14.5T317-452l281 164q16-15 37-23.5t45-8.5q50 0 85 35t35 85q0 50-35 85t-85 35Z" />
+                                            </svg>Share</a>
+                                        <a href=""><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960"
+                                                width="24px" fill="#e3e3e3">
+                                                <path
+                                                    d="m320-160-56-57 103-103H80v-80h287L264-503l56-57 200 200-200 200Zm320-240L440-600l200-200 56 57-103 103h287v80H593l103 103-56 57Z" />
+                                            </svg>Compare</a>
+                                        <a href=""><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960"
+                                                width="24px" fill="#e3e3e3">
+                                                <path
+                                                    d="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Z" />
+                                            </svg><span>Like</span></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="product-card">
+                            <div class="product-image">
+                                <a href=""><img src="content/images/Images 8.png" alt="Syltherine"></a>
+                                <span class="badge new">New</span>
+            
+                            </div>
+                            <div class="product-info">
+                                <a href="">
+                                    <h3>Syltherine</h3>
+                                </a>
+                                <p>Stylish cafe chair</p>
+                                <p class="price">Rp 2.500.000
+                                    <span class="old-price">Rp 3.500.000</span>
+                                </p>
+                            </div>
+                            <div class="hover-overlay">
+                                <div class="overlay">
+                                    <button class="btn-add"><a href="">Add to cart</a></button>
+                                    <div class="actions">
+                                        <a href=""><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960"
+                                                width="24px" fill="#e3e3e3">
+                                                <path
+                                                    d="M680-80q-50 0-85-35t-35-85q0-6 3-28L282-392q-16 15-37 23.5t-45 8.5q-50 0-85-35t-35-85q0-50 35-85t85-35q24 0 45 8.5t37 23.5l281-164q-2-7-2.5-13.5T560-760q0-50 35-85t85-35q50 0 85 35t35 85q0 50-35 85t-85 35q-24 0-45-8.5T598-672L317-508q2 7 2.5 13.5t.5 14.5q0 8-.5 14.5T317-452l281 164q16-15 37-23.5t45-8.5q50 0 85 35t35 85q0 50-35 85t-85 35Z" />
+                                            </svg>Share</a>
+                                        <a href=""><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960"
+                                                width="24px" fill="#e3e3e3">
+                                                <path
+                                                    d="m320-160-56-57 103-103H80v-80h287L264-503l56-57 200 200-200 200Zm320-240L440-600l200-200 56 57-103 103h287v80H593l103 103-56 57Z" />
+                                            </svg>Compare</a>
+                                        <a href=""><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960"
+                                                width="24px" fill="#e3e3e3">
+                                                <path
+                                                    d="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Z" />
+                                            </svg><span>Like</span></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+            
+                    </div>
+                    <button class="secondary-button" type="button">Show More</button>
+                </div>
+            </section>
+            <section class="gallery-section">
+                <div class="gallery-container">
+                    <div class="gallery-info">
+                        <h2 class="gallery-heading">50+ Beautiful rooms inspiration</h2>
+                        <p class="gallery-sub-text">Our designer already made a lot of beautiful prototipe of rooms that inspire you</p>
+                        <button class="button" type="button">Explore More</button>
+                    </div>
+                    <div class="slider-container">
+                        <div class="swiper roomSwiper">
+                            <div class="swiper-wrapper">
+                                <!-- Slide 1 -->
+                                <div class="swiper-slide">
+                                    <div class="room-card">
+                                        <img src="content/images/Rectangle 24.png" alt="Inner Peace" class="room-slide-image">
+                                        <div class="room-overlay">
+                                            <div class="room-details">
+                                                <span class="room-number">01 — Bed Room</span>
+                                                <h3 class="room-title">Inner Peace</h3>
+                                            </div>
+                                            <button class="room-arrow">
+                                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M21 12L9 12M21 12L15 18M21 12L15 6" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                                </svg>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- Slide 2 -->
+                                <div class="swiper-slide">
+                                    <div class="room-card">
+                                        <img src="content/images/Rectangle 25.png" alt="Dining Space" class="room-slide-image">
+                                        <div class="room-overlay">
+                                            <div class="room-details">
+                                                <span class="room-number">02 — Dining Room</span>
+                                                <h3 class="room-title">Elegant Dining</h3>
+                                            </div>
+                                            <button class="room-arrow">
+                                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M21 12L9 12M21 12L15 18M21 12L15 6" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                                </svg>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- Slide 3 -->
+                                <div class="swiper-slide">
+                                    <div class="room-card">
+                                        <img src="content/images/Rectangle 26.png" alt="Living Room" class="room-slide-image">
+                                        <div class="room-overlay">
+                                            <div class="room-details">
+                                                <span class="room-number">03 — Living Room</span>
+                                                <h3 class="room-title">Modern Living</h3>
+                                            </div>
+                                            <button class="room-arrow">
+                                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M21 12L9 12M21 12L15 18M21 12L15 6" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                                </svg>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Pagination -->
+                            <div class="swiper-pagination">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="inspiration-section">
+                <div class="inspiration-info">
+                    <p class="inspiration-sub-heading">Share your setup with</p>
+                    <h2 class="inspiration-heading">#FuniroFurniture</h2>
+                </div> 
+                <div class="inspiration-grid">
+                    <!-- <ul>
+                        <li class="grid-item tall img-1"><img src="content/images/Rectangle 36.png"></li>                   
+                        <li class="grid-item wide img-2"><img src="content/images/Rectangle 38.png"></li>                   
+                        <li class="grid-item normal img-3"><img src="content/images/Rectangle 40.png"></li>                  
+                        <li class="grid-item large img-4"><img src="content/images/Rectangle 43.png"></li>                  
+                        <li class="grid-item normal img-5"><img src="content/images/Rectangle 45.png"></li>                  
+                        <li class="grid-item tall img-6"><img src="content/images/Rectangle 37.png"></li>
+                        <li class="grid-item normal img-7"><img src="content/images/Rectangle 39.png"></li>
+                        <li class="grid-item wide img-8"><img src="content/images/Rectangle 41.png"></li>
+                        <li class="grid-item normal img-9"><img src="content/images/Rectangle 44.png"></li>
+                    </ul> -->
+                    <div class="grid-section-1">
+                        <ul>
+                            <li class="grid-item img-1"><img src="content/images/Rectangle 36.png" alt=""></li>
+                            <li class="grid-item img-2"><img src="content/images/Rectangle 38.png" alt=""></li>
+                            <li class="grid-item img-3"><img src="content/images/Rectangle 37.png" alt=""></li>
+                            <li class="grid-item img-4"><img src="content/images/Rectangle 39.png" alt=""></li>
+                        </ul>
+                    </div>
+                    <div class="grid-section-2">
+                        <ul>
+                            <li class="grid-item img-5"><img src="content/images/Rectangle 40.png" alt=""></li>
+                        </ul>
+                    </div>
+                    <div class="grid-section-3">
+                        <ul>
+                            <li class="grid-item tall img-6"><img src="content/images/Rectangle 43.png"></li>
+                            <li class="grid-item normal img-7"><img src="content/images/Rectangle 45.png"></li>
+                            <li class="grid-item wide img-8"><img src="content/images/Rectangle 41.png"></li>
+                            <li class="grid-item normal img-9"><img src="content/images/Rectangle 44.png"></li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+            <footer class="footer-section">
+                <div class="container">
+                    <div class="footer-container">
+                        <div class="footer-info">
+                            <h1 class="footer-heading">Furniro.</h1>
+                            <p class="footer-text">400 University Drive Suite 200 Coral <br> Gables,<br>FL 33134 USA</p>
+                        </div>
+                        <div class="footer-links">
+                            <p>Links</p>
+                            <ul>
+                                <li><a href="">Home</a></li>
+                                <li><a href="">Shop</a></li>
+                                <li><a href="">About</a></li>
+                                <li><a href="">Contact</a></li>
+                            </ul>
+                        </div>
+                        <div class="footer-extra-links">
+                            <p>Help</p>
+                            <ul>
+                                <li><a href="">Payment Options</a></li>
+                                <li><a href="">Returns</a></li>
+                                <li><a href="">Privacy Policies</a></li>
+                            </ul>
+                        </div>
+                        <div class="footer-form">
+                            <p>Newsletter</p>
+                            <form action="">
+                                <input type="email" name="" placeholder="Enter Your Email Address" id="">
+                                <button type="submit">Subscribe</button>
+                            </form>
+                        </div>
+                    </div>
+                    <p>2023 furino. All rights reverved</p>
+                </div>
+            </footer>
+        </main>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+       
+        <script src="content/js/main.js"></script>
+        <script>
+           $(document).ready(function () {
+                $('.product-card').on('mouseenter', function () {
+                    $(this).find('.hover-overlay').addClass('active');
+                });
+
+                $('.product-card').on('mouseleave', function () {
+                    $(this).find('.hover-overlay').removeClass('active');
+                });
+            });
+
+           document.addEventListener('DOMContentLoaded', function () {
+    // Initialize Swiper Carousel
+    const swiper = new Swiper('.roomSwiper', {
+        slidesPerView: 1,
+        spaceBetween: 24,
+        
+        pagination: {
+            el: '.roomSwiper .swiper-pagination',
+            clickable: true,
+            type: 'bullets',
+        },
+        
+        autoplay: {
+            delay: 4000,
+            disableOnInteraction: false,
+        },
+        
+        breakpoints: {
+            320: { slidesPerView: 1, spaceBetween: 16 },
+            768: { slidesPerView: 1.5, spaceBetween: 20 },
+            1024: { slidesPerView: 2, spaceBetween: 24 },
+            1280: { slidesPerView: 2.5, spaceBetween: 24 }
+        }
+    });
+
+    // Arrow click functionality (Moved inside to fix scope)
+    document.querySelectorAll('.room-arrow').forEach(button => {
+        button.addEventListener('click', (e) => {
+            e.stopPropagation();
+            swiper.slideNext();
+        });
+    });
+});
+        </script>
+        <script>
+        </script>
+    </body>
+</html>
+
+
